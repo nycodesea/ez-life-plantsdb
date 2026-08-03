@@ -1,5 +1,4 @@
 from logging import config
-
 import matplotlib.pyplot as plt
 import numpy as np
 import plotly.graph_objects as go
@@ -8,7 +7,6 @@ from plantsdb import get_chart_data
 
 
 def show_temp_range(rows):
-
     name = [r[0] for r in rows]
     temp_min = [r[1] for r in rows]
     temp_max = [r[2] for r in rows]
@@ -32,7 +30,6 @@ def show_temp_range(rows):
 
 
 def create_temp_range(rows):
-
     fig = go.Figure()
 
     for temp in range(-20, 50):
@@ -84,7 +81,6 @@ def create_gantt_chart(rows):
     ]
 
     for event, start, end in events:
-
         if start is None or end is None:
             continue
 
