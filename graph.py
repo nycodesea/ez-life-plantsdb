@@ -1,8 +1,6 @@
-from logging import config
 import matplotlib.pyplot as plt
 import numpy as np
 import plotly.graph_objects as go
-import pandas as pd
 from plantsdb import get_chart_data
 
 
