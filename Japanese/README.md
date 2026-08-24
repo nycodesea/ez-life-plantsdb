@@ -1,50 +1,53 @@
 # EZPlants
 
-A plant database application built with Python.
+Pythonで作成した植物データベースアプリケーションです。
 
-It allows you to manage plant information and visualize growing conditions with charts.
+植物の情報を管理したり、栽培条件をグラフで確認したりできます。
 
-## Features
+## 機能
 
-- Add, update, and delete plant data
-- Search plants by name
-- Display comfortable temperature ranges
-- Display growing schedules with a Gantt chart
-- Display watering logs from [Waterflow](https://github.com/nycodesea/ez-life-waterflow)
-- SQLite database
+- 植物データの追加・更新・削除
+- 植物名による検索
+- 適温範囲の表示
+- 栽培スケジュールのガントチャート表示
+- [Waterflow](https://github.com/nycodesea/ez-life-waterflow)からの水やり記録の表示
+- SQLiteデータベースを使用
 
-## Screenshots
-![Input form](assets/EZPlants1.png)
-![charts](assets/EZPlants2.png)
-## Installation
+## スクリーンショット
 
-```
+![入力フォーム](assets/EZPlants1.png)
+![グラフ](assets/EZPlants2.png)
+
+## インストール
+
+```bash
 git clone https://github.com/nycodesea/EZPlants.git
 cd EZPlants
 uv sync
 ```
 
-## Usage
+## 使い方
 
 ```
 uv run python app.py
 ```
 
-Open the displayed URL in your browser.
+表示されたURLをブラウザで開いてください。
 
-You can:
+以下の操作ができます。
 
-- Add, update, and delete plant data
-- Search for plants
-- View temperature charts
-- View growing schedules using a Gantt chart
+- 植物データの追加・更新・削除
+- 植物の検索
+- 温度グラフの表示
+- ガントチャートによる栽培スケジュールの表示
+- Waterflowによる水やり記録の確認
 
-## Future Plans
+## 今後の予定
 
-- Integrate with other EZ applications
-- Use EZPlants as a central plant database
-- ~~Connect with [EZ WaterFlow](https://github.com/nycodesea/ez-life-waterflow) for automatic watering~~
+- 他のEZアプリケーションとの連携
+- EZPlantsを植物情報の中心となるデータベースとして使用する
+- ~~[EZ WaterFlow](https://github.com/nycodesea/ez-life-waterflow)と連携した自動水やり~~
 
-## License
+## ライセンス
 
 MIT License
