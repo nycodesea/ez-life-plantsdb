@@ -1,4 +1,5 @@
 # EZPlants
+[Japanese](./README_ja.md)
 
 A plant database application built with Python.
 
