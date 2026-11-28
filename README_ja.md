@@ -1,4 +1,5 @@
 # EZPlants
+[English](./README.md)
 
 Pythonで作成した植物データベースアプリケーションです。
 
