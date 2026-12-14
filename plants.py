@@ -1,7 +1,7 @@
 # logic testfile
+import graph
 import plantsdb
 from plantsdb import DB
-import graph
 
 TABLE = "plants_data"
 FAVTABLE = "plants_fav_data"
@@ -21,9 +21,11 @@ if user_input == "0":
     if user_input:
         gantt_rows = plantsdb.get_gantt_data(user_input, TABLE, DB)
         graph.create_gantt_chart(gantt_rows)
+
 elif user_input == "1":
     plantsdb.save_plants(plantsdb.Input_plants_data(), TABLE, DB)
     print("Saved.")
+
 elif user_input == "2":
     user_input = input("Input an item name to dlete: ")
     user_choose = input('Choose a table "Plants" or "Favorite": ')

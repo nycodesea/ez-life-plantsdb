@@ -1,10 +1,10 @@
-from dash import Dash, html, dcc, dash_table, Input, Output, State
 import pandas as pd
-import plantsdb
-from graph import create_temp_range, create_gantt_chart, create_watering_graph
-from plantsdb import DB
+from dash import Dash, Input, Output, State, dash_table, dcc, html
 from flask import request
-from plantsdb import add_watering_log
+
+import plantsdb
+from graph import create_gantt_chart, create_temp_range, create_watering_graph
+from plantsdb import DB, add_watering_log
 
 TABLE = "plants_data"
 FAVTABLE = "plants_fav_data"
@@ -172,10 +172,10 @@ def save_plant_callback(n_clicks, *values):
 
     plantsdb.save_plants(plants_dict)
 
-    return f'{plants_dict["name"]} has been saved'
+    return f"{plants_dict['name']} has been saved"
 
 
-# temp-graph
+# temperature-graph
 @app.callback(
     Output("temp-graph", "figure"),
     Input("search-box", "value"),
